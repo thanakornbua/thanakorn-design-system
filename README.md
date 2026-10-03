@@ -1,97 +1,85 @@
-The system for everything that carries Thanakorn Buathongtanakarn's name: thanakorn.site and its tools, research posters and papers, talk decks, TCAS and scholarship portfolios, proposals, share cards and link previews. It holds at four scales: an app screen, a printed sheet, a 1920×1080 slide and a 1080×1350 share card.
+<p align="center"><img src="assets/cover.png" alt="thanakorn. cover: wordmark with an ember full stop, colour blocks and a dot grid" width="900"></p>
 
-> **Core idea:** a measured number is the interface, and colour is where it lives. Show the one figure that answers the question, large and exact, on calm ground; let a living gradient carry the mood around it, never the facts.
+<p align="center">
+  <img alt="themes" src="https://img.shields.io/badge/themes-Light%20%C2%B7%20Graphite-1a1a1a?style=flat-square">
+  <img alt="action" src="https://img.shields.io/badge/action-%231a6fad-1a6fad?style=flat-square">
+  <img alt="ember" src="https://img.shields.io/badge/ember-now-f05a1a?style=flat-square">
+  <img alt="colour" src="https://img.shields.io/badge/colour-OKLCH-1a7f5a?style=flat-square">
+  <img alt="components" src="https://img.shields.io/badge/components-20-656b74?style=flat-square">
+  <img alt="react" src="https://img.shields.io/badge/React-18-0f0f0e?style=flat-square">
+  <img alt="type" src="https://img.shields.io/badge/type-Geist%20%C2%B7%20IBM%20Plex-3d4148?style=flat-square">
+  <img alt="visibility" src="https://img.shields.io/badge/repo-private-c0392b?style=flat-square">
+</p>
 
-Three sources, one language: **clinical precision** (a cool near-white canvas, one blue for action, restraint), **Lifedots** (graphite, dots that count time, an ember "now"), and **Carbon's structure** (the 2x spacing scale, layering, productive vs expressive type and motion). The new layer is **nature-built gradients**, mixed in OKLCH, used on hero surfaces and as thin accents.
+# thanakorn. design system
 
-**Tone:** calm, sharp, confident, unexpectedly deep. **The single rule:** never overstate, in copy or in colour.
+The system for everything that carries Thanakorn Buathongtanakarn's name: thanakorn.site and its tools, research posters and papers, talk decks, TCAS and scholarship portfolios, proposals, share cards and link previews.
 
----
+> A measured number is the interface, and colour is where it lives. Show the one figure that answers the question, large and exact, on calm ground. Never overstate, in copy or in colour.
 
-## Content fundamentals
+Exported from Claude Design. See [SOURCE.md](SOURCE.md) for provenance and how to re-sync.
 
-- **Voice:** first person, plain and declarative, a builder's register: what was made, what it does, what it measured. "I look system failures in the eye." Short sentences. No hedging, no hype, no exclamation marks, no superlatives.
-- **Person:** "I" as Tan; "you" only when addressing the reader (contact copy, instructions). Never "we" for one person.
-- **Casing:** sentence case for headings and buttons. UPPERCASE only in the mono `label` style (eyebrows, metadata, badges) at 0.08em tracking.
-- **Numbers carry the argument.** "Median 41 min" beats "very slow". Units stay attached; values with units sit in `data` (Plex Mono) or a KeyFigure. Tabular digits always.
-- **Honesty markers:** estimates get `≈` plus the method ("interpolated"); missing values read `unknown` / `ไม่ทราบ`, never 0; ranges are labelled as ranges; summaries of official data say `ไม่ใช่เว็บไซต์ทางการ` (not an official site). Claims about use are not claims about benefit.
-- **Bilingual:** English-first for headings, labels and errors; Thai wherever the audience is Thai, in the same stack. Pair subjects `ฟิสิกส์ (Physics)`. Thai dates `10 มี.ค. 2570` with the Gregorian date secondary `10 Mar 2027`; times `15:28 น.` only for real instants. Thai lines are written, not machine-translated, and run shorter.
-- **No emoji, no slogans, no decorative icons.** A label is a label.
-- **On-brand copy:**
-  - Eyebrow: `RESEARCH · 2025`, `HEALTH POLICY · 2025`, `// cohort.summary`, `วันสำคัญถัดไป`
-  - Headline: "Triage latency in Bangkok EDs", "Data that reaches the bedside"
-  - Figure: `23 min` · "Median door-to-triage" · `was 41 min · n = 312`
-  - Estimate: `≈ #17,811 · interpolated · of 91,539`
-  - Pull quote: *"The bottleneck was never the doctors. It was the queue they could not see."*
-  - Actions: "View work", "Download PDF", "Read paper →", "Try again", `ดาวน์โหลด`
-  - Contact: "I read everything, and I reply to what I can act on."
+## Look
 
----
+| Light | Graphite |
+| --- | --- |
+| <img src="assets/components-light.png" alt="Buttons, badges, card, key figure and progress bar in Light"> | <img src="assets/components-graphite.png" alt="The same components in Graphite"> |
 
-## Visual foundations
+Both screenshots come from [`examples/index.html`](examples/index.html). Add `?graphite` to the URL for the dark theme.
 
-### Themes
-Two complete themes, switched with `data-theme` on any element: **Light** (`background` #f7f8fa, `ink` #0f0f0e) and **Graphite** (`background` #1a1a1a, `ink` #ffffff). Every token has a value in both; build and check every surface in both. Gradient stops change with the theme: pastel in Light (ink text), deep in Graphite (white text), so `on-field` always reads.
+## What is in here
 
-### Colour roles
-- **Neutrals and layering (from Carbon):** `background` is layer 0; `surface` is layer 1 (cards, inputs, nav); `surface-2` is layer 2 inside a surface. Never nest a third layer; use a border instead. Body copy is `ink`, secondary `text-2`, metadata `muted`; all three hold 4.5:1 on all three layers in both themes.
-- **Action (clinical blue):** `action` is the one interactive colour: primary buttons, links, active nav, selection, section eyebrows. Text on it is `on-action`. Never body copy, never a decorative fill.
-- **Ember (now):** `ember` marks the present and the self: the wordmark's dot, today's dot, the viewer's own value, a running timer. Scarce: one or two per surface. Never a button, link or text under 24px; use `ember-text` when it must be small text. Blue (action) and orange (now) sit opposite on the wheel so they never get confused, including for red-green colour-blind readers.
-- **Status:** `success`, `warning`, `urgent` (text and icons) with `*-subtle` grounds. Always with a word; success and urgent are never told apart by hue alone.
-- **Borders:** `border` for decorative hairlines, `border-strong` for emphasis (the header's bottom edge), `border-control` (3:1) for anything you can click or type into.
-- **Focus:** a solid 2px `focus` ring at a 2px offset on every focusable element (blue in Light, white in Graphite).
+| Path | What |
+| --- | --- |
+| [`BRAND.md`](BRAND.md) | The brand book: voice, themes, colour roles, type, spacing, shape, motion, iconography. Start here. |
+| [`surfaces.md`](surfaces.md) | When a surface gets a gradient **field**, an **accent** rule, or stays **flat**. Decide before layout. |
+| [`gradients.md`](gradients.md), [`textures.md`](textures.md) | How the four OKLCH nature fields, finishes, pixels and dot accents are built and measured. |
+| [`tokens.json`](tokens.json) | Every token, with a Light and a Graphite value and a usage note. The source of truth. |
+| [`dist/tokens.css`](dist/tokens.css) | Generated CSS custom properties, `@font-face` and type classes. Rebuild with `node scripts/build-tokens-css.mjs`. |
+| [`components/`](components) | `bundle.js` (global `window.Thanakorn`), `bundle.css`, `index.d.ts`, and a README and preview per component. |
+| [`fonts/`](fonts) | Geist (variable) and IBM Plex Sans Thai. IBM Plex Serif, Mono and Pixelify Sans load from Google Fonts. |
+| [`assets/Examples/`](assets/Examples) | Contact sheets of every template, finish, combination and dot accent, in both themes. |
+| [`_claude-design-type/`](_claude-design-type) | Reference copy of the Claude Design runtime and format docs that produced this system. |
 
-### Gradients: hero surfaces and accents only
-Four nature fields, each four OKLCH stops: **dawn** (apricot, coral, rose, orchid), **lagoon** (mint, aqua, sky, periwinkle), **canopy** (lime, leaf, jade, glacier), **dusk** (amber, ember, magenta, iris). The method is in the *Gradients* section.
+## Use it
 
-- **Hero surfaces** (GradientField): page heroes, title and section slides, share cards, link previews, covers. One per screen. Holds display type, a KeyFigure, a wordmark and glass Cards; never paragraphs, tables or forms.
-- **Accents** (GradientRule, ProgressBar fill): thin lines between each variant's `-strong-1` and `-strong-2` stops, which hold 3:1 on flat grounds. One or two per page, matching the page's field.
-- **Never:** gradient text, gradient buttons, gradient borders on cards, gradients behind long copy, more than one field variant per screen, animated hue cycling.
-- **Choosing a field:** `dawn` personal pages and talks; `lagoon` research, health, data; `canopy` biology, robotics, making; `dusk` launches and announcements.
+```html
+<link rel="stylesheet" href="dist/tokens.css">
+<link rel="stylesheet" href="components/bundle.css">
+<script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="components/bundle.js"></script>
+<html data-theme="graphite"> <!-- or "light" (default) -->
+```
 
-### Finishes, textures, pixels and dots
-A field is four choices: **finish** `mesh` (GradientField, default) or `watercolor` (Wash); **pixelate** `{cell}` on any finish (`pixel` = pixelated mesh, PixelField); **texture** `paper | grain | halftone | linen | none` on any finish; and the **accent**: `dots` (DotGradient — an ember halftone fading from a corner, the AI Passport look, on a flat ground or a field) for communication, or a line otherwise. Watercolor suits personal, writing and nature; pixel suits robotics, games and tools; clinical subjects always stay mesh and never pixelate. Flat personal pages may carry `paper` at low strength; flat research pages may carry Contours. Never under data. `PixelSprite` marks and `pixel-display` / `pixel-label` type may sit on any finish, but not in clinical or formal work. `surfaceFor()` returns all four choices; the method and 200-combination contrast measurements are in *Finishes, textures, pixels and dots*.
+```js
+const T = window.Thanakorn, h = React.createElement;
+const { surface, variant } = T.surfaceFor({ role: "hero", words: 9, subject: "research" });
+// follow the result: "field" | "accent" | "flat"
+ReactDOM.createRoot(root).render(h(T.KeyFigure, { value: 23, unit: "min", label: "Median door-to-triage" }));
+```
 
-### Glass
-The `glass` Card is the only translucent surface: `glass` fill, `glass-edge` hairline, `blur-glass` backdrop blur, `radius-xl`, `shadow-glass`, `ink` text. It exists only on a GradientField. Nowhere else: no frosted nav bars, no frosted modals.
+## Components
 
-### Type
-One stack per role, never swapped:
-- **Geist** (sans): display, UI, numbers. Expressive styles `figure` 128, `display` 72, `headline` 48 for heroes and slides (tight tracking, 600); productive styles `heading-1` 32 to `caption` 12 for UI.
-- **IBM Plex Serif**: long-form only, `serif-body` 18/1.75 for essays and abstracts at `measure`, `serif-quote` for one pull quote per page.
-- **IBM Plex Mono**: `label` (uppercase eyebrows, badges), `data` (values with units, IDs), `code`.
-- **IBM Plex Sans Thai**: all Thai, `thai-body` 16/1.8 and `thai-heading` 24/1.45; the extra leading keeps tone marks from clipping.
-Weights 400, 500, 600 only. Display numbers use tabular digits.
+**Primitives:** Wordmark · Button · Badge · Card · GradientField · KeyFigure · DotGrid · ProgressBar · GradientRule  
+**Finishes and accents:** Wash · PixelField · Texture · DotGradient · DotScale · Contours · PixelSprite  
+**Templates:** Slide (1920×1080) · ShareCard (1080×1350) · OgImage (1200×630) · Masthead
 
-### Spacing and layout
-Carbon's scale, exact: `space-01` 2 · `space-02` 4 · `space-03` 8 · `space-04` 12 · `space-05` 16 · `space-06` 24 · `space-07` 32 · `space-08` 40 · `space-09` 48 · `space-10` 64 · `space-11` 80 · `space-12` 96 · `space-13` 160. Content caps at `container` (72rem); prose at `measure` (42rem). Gutters `gutter` 16px on phones, `gutter-wide` 32px from 672px. The sticky header is `header-height` 56px, `surface` with a `border-strong` bottom edge and no background change on scroll. Never squeeze spacing to fit more; cut content.
+## The rules in short
 
-### Shape and depth
-`radius-sm` 4 badges · `radius-md` 8 inputs · `radius-lg` 14 cards · `radius-xl` 24 fields and glass · `radius-pill` buttons, tags, tracks. One shadow per element: `shadow-sm` resting cards, `shadow-md` menus, `shadow-glass` glass on a field. Shadows are cool-neutral in Light and black in Graphite; never coloured.
+- Two themes, **Light** (`background` `#f7f8fa`) and **Graphite** (`#1a1a1a`). Check every surface in both.
+- One interactive colour, `action`. `ember` means "now" and stays scarce. Status colours always come with a word.
+- Gradients belong on hero surfaces only, one per view, and as thin accent rules. Never under data, forms, tables, code or sombre content.
+- Working UI such as dashboards and status pages is flat, with at most one accent rule.
+- Geist for display and UI, IBM Plex Serif for long-form, IBM Plex Mono for labels and data, IBM Plex Sans Thai for Thai. Weights 400, 500, 600.
+- No emoji, no slogans, no decorative icons. Numbers carry the argument, with their units attached.
 
-### Motion
-Carbon's two modes. **Productive** (`ease-productive`, `duration-fast-02` to `duration-moderate-02`) for UI: hover colour, toggles, menus. **Expressive** (`ease-expressive`, `duration-slow-01`/`slow-02`) for heroes: a field fading in, a figure settling. Press is `scale(0.98)`. No bounce, no parallax, no looping motion, never count a live value up from zero. `prefers-reduced-motion` removes all of it; everything resolves to its final state for print and PDF.
+## Examples
 
-### Imagery
-No stock photos, no illustration. Visuals are data, type, dots and the gradient fields. Real source images (screenshots, scans, clinical figures) sit on `surface` with a `border` hairline, never on a gradient.
+<img src="assets/Examples/thanakorn-contact-sheet-light.png" alt="Contact sheet of every template with its surface decision, Light" width="900">
 
----
+More sheets in [`assets/Examples/`](assets/Examples): finishes, combinations and dot accents, each in Light and Graphite.
 
-## Iconography
+## Licence
 
-- **No logo mark.** The Wordmark is the mark: `thanakorn` in Geist 600 with an `ember` dot as the full stop; short form `tan.`.
-- **Pixel marks** (`PixelSprite`) are the one exception to "no decorative icons", and only beside the pixel finish.
-- **Lucide only**, 1.5px stroke at 20px+, 2px at 16px, `currentColor`, always beside a text label. Fixed meanings: `arrow-up-right` opens an external site in a new tab; `arrow-right` goes somewhere inside the site; `rotate-ccw` retries.
-- **Typed glyphs over icons:** `→` on navigating links, `·` as the mono separator, `≈` for estimates, and clinical notation (`±`, `128/84`).
-- **No emoji, ever.** Icon-only buttons carry an `aria-label`; decorative icons are `aria-hidden`.
-
----
-
-## Components and templates
-
-Primitives: `Wordmark` · `Button` · `Badge` · `Card` (surface, data, glass) · `GradientField` · `KeyFigure` · `DotGrid` · `ProgressBar` · `GradientRule`.
-Finishes, textures and accents: `Wash` · `PixelField` · `Texture` · `DotGradient` · `DotScale` · `Contours` · `PixelSprite`.
-Templates: `Slide` (1920×1080: title, section, figure, evidence, quote, statement, closing) · `ShareCard` (1080×1350) · `OgImage` (1200×630) · `Masthead` (document and page headers).
-All on `window.Thanakorn`; each has a README with what the consumer provides and the do's and don'ts.
-
-**Before building any surface, decide its treatment:** call `Thanakorn.surfaceFor({ role, words, hasData, medium, tone, subject, partOfSet })` and follow the returned `surface` (`field`, `accent` or `flat`), `variant`, `finish`, `pixelate`, `texture` and `accent`. Templates take `finish`, `pixelate`, `texture`, `dots`, `seed` and `cell` directly. The rules behind it, with worked decisions, are in the *When to use a gradient* section. The templates already apply them; `surface` on a Slide may only override toward quieter. The *Examples* asset group holds contact sheets of every template with its decision.
+No licence is set for the design itself; all rights reserved by the owner. Geist and the IBM Plex families are licensed under the SIL Open Font License.
