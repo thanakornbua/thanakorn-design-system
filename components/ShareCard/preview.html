@@ -1,0 +1,14 @@
+<!-- @dsCard group="Templates" height=360 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>ShareCard — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(T.ShareCard, { variant: 'canopy', scale: 0.24, eyebrow: 'SKRC \u00b7 LTRC 2026', title: 'Fifty teams, one scoring system', figure: 50, unit: 'teams', label: 'ran on skrc-cms', note: 'example content' }),
+    h(T.ShareCard, { variant: 'dusk', theme: 'graphite', scale: 0.24, eyebrow: 'Release \u00b7 v2', title: 'Lifedots now counts to your exam date' })));
+</script>
+</body>
+</html>

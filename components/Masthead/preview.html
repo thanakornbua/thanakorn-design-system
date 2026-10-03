@@ -1,0 +1,14 @@
+<!-- @dsCard group="Templates" height=420 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Masthead — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gap: 40, width: '100%' } },
+    h(T.Masthead, { eyebrow: 'Essay \u00b7 2026', title: 'Why I measure the queue, not the doctor', dek: 'A year of watching triage from the corridor.', meta: '10 มี.ค. 2570 \u00b7 10 Mar 2027 \u00b7 8 min', variant: 'dawn' }),
+    h(T.Masthead, { band: true, variant: 'lagoon', eyebrow: 'Research', title: 'Clinical data, built to be used', dek: 'Projects in health policy and emergency care.' })));
+</script>
+</body>
+</html>

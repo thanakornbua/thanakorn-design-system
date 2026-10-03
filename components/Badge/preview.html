@@ -1,0 +1,12 @@
+<!-- @dsCard group="Status" height=72 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Badge — preview</title></head>
+<body>
+<div id="root" class="th-row"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(T.Badge, null, 'Draft'), h(T.Badge, { tone: 'action' }, 'In review'), h(T.Badge, { tone: 'success' }, 'Published'), h(T.Badge, { tone: 'warning' }, 'Estimate'), h(T.Badge, { tone: 'urgent' }, 'Overdue')));
+</script>
+</body>
+</html>

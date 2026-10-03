@@ -1,0 +1,12 @@
+<!-- @dsCard group="Accents" height=320 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>DotGradient — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h('div', { style: { position: 'relative', width: 420, height: 260, borderRadius: 24, background: 'var(--background)', boxShadow: '0 0 0 1px var(--border)', overflow: 'hidden', padding: 28, boxSizing: 'border-box' } }, h(T.DotGradient, { corner: ['top-right', 'bottom-left'], reach: [0.8, 0.4], pitch: 16, style: { position: 'absolute', inset: 0 } }), h('p', { className: 'th-eyebrow', style: { position: 'relative', marginTop: 60 } }, 'Now live'), h('h3', { style: { position: 'relative', margin: '8px 0 0', fontSize: 40, letterSpacing: '-0.04em' } }, 'AI Passport')), h('div', { style: { display: 'grid', gap: 16, width: 360, alignContent: 'center' } }, h(T.GradientRule, { look: 'dots' }), h(T.GradientRule, { look: 'dots', weight: 'bold' }), h(T.GradientRule, { look: 'dots', tone: 'action', fade: 'both' }), h(T.GradientRule, { look: 'dots', tone: 'field', variant: 'canopy' }))));
+</script>
+</body>
+</html>

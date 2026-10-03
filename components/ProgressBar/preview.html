@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=150 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>ProgressBar — preview</title></head>
+<body>
+<div id="root" class="th-stack"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(T.ProgressBar, { value: 23, max: 40, label: 'Focus block', valueText: '23 / 40 min' }), h(T.ProgressBar, { value: 64, label: 'Cohort coded', variant: 'canopy' }), h(T.ProgressBar, { value: 80, label: 'Upload', solid: true })));
+</script>
+</body>
+</html>

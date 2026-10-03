@@ -1,0 +1,12 @@
+<!-- @dsCard group="Containers" height=260 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Card — preview</title><style>#root{align-items:stretch}</style></head>
+<body>
+<div id="root" class="th-row"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(T.Card, { eyebrow: 'Research · 2025', title: 'Triage latency in Bangkok EDs', style: { width: 280 } }, 'Median door-to-triage fell from 41 to 23 minutes after the queue board went live.'), h(T.Card, { variant: 'data', eyebrow: '// cohort.summary', title: 'n = 312', style: { width: 240 } }, 'STEMI 41% · NSTEMI 59%\nmedian age 63'), h(T.GradientField, { variant: 'lagoon', style: { padding: 24 } }, h(T.Card, { variant: 'glass', eyebrow: 'Model', title: 'Lifedots', style: { width: 220 } }, 'Time, counted as dots.'))));
+</script>
+</body>
+</html>

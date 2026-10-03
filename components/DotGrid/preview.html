@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=140 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>DotGrid — preview</title></head>
+<body>
+<div id="root" class="th-row"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(T.DotGrid, { total: 48, elapsed: 29, columns: 12 }), h(T.DotGrid, { total: 9, elapsed: 5, columns: 3, size: 'lg', label: 'Day 6 of 9' })));
+</script>
+</body>
+</html>

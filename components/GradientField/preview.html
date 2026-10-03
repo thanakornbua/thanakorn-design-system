@@ -1,0 +1,12 @@
+<!-- @dsCard group="Gradients" height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>GradientField — preview</title></head>
+<body>
+<div id="root" class="th-stack"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(T.GradientField, { variant: 'dawn', minHeight: 220 }, h('p', { className: 'th-eyebrow', style: { color: 'inherit' } }, 'Talk · 2026'), h('h2', { style: { margin: '8px 0 0', font: '600 44px/1.02 var(--font-sans)', letterSpacing: '-0.035em', maxWidth: 520 } }, 'Data that reaches the bedside'), h('div', { style: { display: 'flex', gap: 16, marginTop: 24, flexWrap: 'wrap' } }, h(T.Card, { variant: 'glass', title: 'Dawn', style: { width: 200 } }, 'Warm default for personal pages.'))), h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16 } }, ['lagoon','canopy','dusk'].map(function (v) { return h(T.GradientField, { key: v, variant: v, minHeight: 120, style: { padding: 20 } }, h('p', { className: 'th-eyebrow', style: { color: 'inherit' } }, v)); }))));
+</script>
+</body>
+</html>

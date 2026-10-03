@@ -1,0 +1,16 @@
+<!-- @dsCard group="Templates" height=420 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Slide — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(T.Slide, { kind: 'title', variant: 'lagoon', scale: 0.22, eyebrow: 'Health policy \u00b7 2026', title: 'Data that reaches the bedside', subtitle: 'Integrating STEMI records across Bangkok EDs', footer: 'SWS Research Day', page: 1 }),
+    h(T.Slide, { kind: 'figure', variant: 'lagoon', scale: 0.22, figure: 23, unit: 'min', label: 'Median door-to-triage', note: 'was 41 min \u00b7 n = 312', page: 4 }),
+    h(T.Slide, { kind: 'evidence', variant: 'lagoon', scale: 0.22, eyebrow: 'Results', title: 'Where the minutes went', rows: [['Step','Before','After'],['Arrival to triage','41 min','23 min'],['Triage to ECG','12 min','9 min'],['ECG to cath lab call','18 min','unknown']], note: 'Source: example data for the template', page: 5 }),
+    h(T.Slide, { kind: 'quote', variant: 'lagoon', scale: 0.22, title: 'The bottleneck was never the doctors. It was the queue they could not see.', subtitle: 'Field notes, 2025', page: 6 })));
+</script>
+</body>
+</html>

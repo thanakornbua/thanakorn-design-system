@@ -1,0 +1,100 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Examples": {
+      "name": "Examples",
+      "tile": "l",
+      "order": [
+        "thanakorn-contact-sheet-light.png",
+        "thanakorn-contact-sheet-graphite.png",
+        "thanakorn-finishes-light.png",
+        "thanakorn-finishes-graphite.png",
+        "thanakorn-combos-light.png",
+        "thanakorn-combos-graphite.png",
+        "thanakorn-dots-light.png",
+        "thanakorn-dots-graphite.png"
+      ],
+      "files": {
+        "thanakorn-contact-sheet-light.png": {
+          "name": "thanakorn-contact-sheet-light.png",
+          "blob": "33ba420f5f91e3006b943d00f1ebc423",
+          "size": 6154609,
+          "type": "image/png"
+        },
+        "thanakorn-contact-sheet-graphite.png": {
+          "name": "thanakorn-contact-sheet-graphite.png",
+          "blob": "39dfa033aa8aa6a8c37851a83bcf129b",
+          "size": 6262670,
+          "type": "image/png"
+        },
+        "thanakorn-finishes-light.png": {
+          "name": "thanakorn-finishes-light.png",
+          "blob": "c5e74314d5785ddb5786641af7ddb3c1",
+          "size": 6190743,
+          "type": "image/png"
+        },
+        "thanakorn-finishes-graphite.png": {
+          "name": "thanakorn-finishes-graphite.png",
+          "blob": "09ca4eb58bc100baa0838218bd603816",
+          "size": 5393562,
+          "type": "image/png"
+        },
+        "thanakorn-combos-light.png": {
+          "name": "thanakorn-combos-light.png",
+          "blob": "81315f25eb013baf50c8da1e3f64311f",
+          "size": 8247994,
+          "type": "image/png"
+        },
+        "thanakorn-combos-graphite.png": {
+          "name": "thanakorn-combos-graphite.png",
+          "blob": "40bbc23c073e266c737b6110d199f772",
+          "size": 7130308,
+          "type": "image/png"
+        },
+        "thanakorn-dots-light.png": {
+          "name": "thanakorn-dots-light.png",
+          "blob": "9c460c1207c10054b475a8e1a7bb3906",
+          "size": 1123175,
+          "type": "image/png"
+        },
+        "thanakorn-dots-graphite.png": {
+          "name": "thanakorn-dots-graphite.png",
+          "blob": "b15da50574f0a1dc6bd4f58603d7e7cb",
+          "size": 1184996,
+          "type": "image/png"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-02T08:32:23Z",
+    "v": 1
+  },
+  "docs": {
+    "sections": []
+  },
+  "groups": [
+    "Examples"
+  ],
+  "lastChange": {
+    "by": "Tan",
+    "at": "2026-10-03T06:17:48Z",
+    "via": "Claude (Cowork)",
+    "note": "Softer watercolor blooms; dot knock-out re-measures after web fonts load; exportWashSVG helper and sprite maps; contrast numbers re-measured"
+  },
+  "layout": "files",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "Thanakorn",
+  "sections": {},
+  "title": "thanakorn."
+}

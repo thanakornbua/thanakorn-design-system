@@ -1,0 +1,12 @@
+<!-- @dsCard group="Finishes" height=200 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Texture — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, ['paper','grain','halftone','linen'].map(function (k) { return h('div', { key: k, className: 'th-textured', style: { width: 200, height: 140, padding: 18, borderRadius: 14, background: 'var(--surface)', boxShadow: '0 0 0 1px var(--border)', boxSizing: 'border-box' } }, h(T.Texture, { kind: k }), h('p', { className: 'th-eyebrow' }, k), h('p', { style: { margin: '6px 0 0', fontWeight: 500 } }, 'Low strength')); })));
+</script>
+</body>
+</html>

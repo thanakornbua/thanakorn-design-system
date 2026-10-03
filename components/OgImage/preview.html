@@ -1,0 +1,14 @@
+<!-- @dsCard group="Templates" height=200 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>OgImage — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(T.OgImage, { variant: 'dawn', scale: 0.36, eyebrow: 'Writing', title: 'Why I measure the queue, not the doctor' }),
+    h(T.OgImage, { variant: 'lagoon', theme: 'graphite', scale: 0.36, eyebrow: 'Research', title: 'STEMI integration across Bangkok EDs' })));
+</script>
+</body>
+</html>

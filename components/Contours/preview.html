@@ -1,0 +1,12 @@
+<!-- @dsCard group="Finishes" height=220 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Contours — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h('div', { className: 'th-textured', style: { position: 'relative', overflow: 'hidden', width: 440, height: 180, padding: 24, borderRadius: 14, background: 'var(--surface)', boxShadow: '0 0 0 1px var(--border)', boxSizing: 'border-box' } }, h(T.Contours, { seed: 9 }), h('p', { className: 'th-eyebrow', 'data-tone': 'action' }, 'Research'), h('h3', { style: { margin: '6px 0 0', fontSize: 26, letterSpacing: '-0.02em' } }, 'Terrain of a waiting room')), h(T.GradientField, { variant: 'lagoon', style: { width: 440, height: 180, boxSizing: 'border-box' } }, h(T.Contours, { seed: 3, tone: 'field' }), h('p', { className: 'th-eyebrow', style: { color: 'inherit' } }, 'On a field'))));
+</script>
+</body>
+</html>

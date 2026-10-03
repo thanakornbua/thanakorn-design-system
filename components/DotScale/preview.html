@@ -1,0 +1,12 @@
+<!-- @dsCard group="Accents" height=150 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>DotScale — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gap: 12, width: 420 } }, ['Free','Instant','Think','High','Ultra Think'].map(function (t, i) { return h('div', { key: t, style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center' } }, h('span', { style: { fontWeight: 600, fontSize: 18 } }, t), h(T.DotScale, { value: i + 1, label: t + ': depth ' + (i + 1) + ' of 5' })); })));
+</script>
+</body>
+</html>

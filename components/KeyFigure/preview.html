@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=220 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>KeyFigure — preview</title></head>
+<body>
+<div id="root" class="th-row"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(T.KeyFigure, { value: 23, unit: 'min', label: 'Median door-to-triage', note: 'was 41 min · n = 312' }), h(T.GradientField, { variant: 'dusk', style: { padding: 24 } }, h(T.KeyFigure, { value: '17,811', estimate: true, size: 'sm', label: 'อันดับโดยประมาณ', note: 'interpolated · of 91,539' })), h(T.KeyFigure, { value: null, size: 'sm', label: 'Readmission rate', note: 'not yet measured' })));
+</script>
+</body>
+</html>

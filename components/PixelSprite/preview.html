@@ -1,0 +1,12 @@
+<!-- @dsCard group="Finishes" height=120 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>PixelSprite — preview</title><style>#root{display:flex;flex-wrap:wrap;gap:16px;padding:24px}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var T = window.Thanakorn, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'flex', gap: 24, alignItems: 'end' } }, T.PixelSprite.names.map(function (n) { return h('div', { key: n, style: { display: 'grid', justifyItems: 'center', gap: 6 } }, h(T.PixelSprite, { name: n, size: 48 }), h('span', { className: 'th-pixel-label', style: { fontSize: 12, color: 'var(--muted)' } }, n)); })));
+</script>
+</body>
+</html>
