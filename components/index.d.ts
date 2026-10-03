@@ -327,7 +327,7 @@ export interface ContoursProps { rings?: number; seed?: number; tone?: "line" | 
 export declare function Contours(props: ContoursProps): JSX.Element;
 
 /** 12×12 pixel mark drawn from tokens. */
-export interface PixelSpriteProps { name: "pulse" | "heart" | "robot" | "leaf" | "sun" | "drop" | "dots"; size?: number; label?: string; className?: string }
+export interface PixelSpriteProps { name: "pulse" | "heart" | "robot" | "leaf" | "sun" | "drop" | "dots" | "box"; size?: number; label?: string; className?: string }
 export declare function PixelSprite(props: PixelSpriteProps): JSX.Element;
 
 /** A halftone dot field fading from a corner (or along a line). One colour; brightness and size fall off together; dots under text are knocked back. */

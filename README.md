@@ -27,6 +27,15 @@ Exported from Claude Design. See [SOURCE.md](SOURCE.md) for provenance and how t
 
 Both screenshots come from [`examples/index.html`](examples/index.html). Add `?graphite` to the URL for the dark theme.
 
+## Logo and sub-service marks
+
+| Main logo | Uptime Kuma | Homebox |
+| --- | --- | --- |
+| <img src="brand/logo/logo-192.png" width="96" alt="Dot-grid logo: 4×4 dots on an ink tile, one ember dot"> | <img src="brand/sprites/pulse-192.png" width="96" alt="Pixel pulse sprite"> | <img src="brand/sprites/box-192.png" width="96" alt="Pixel box sprite"> |
+| `brand/logo/` | `brand/sprites/pulse*` | `brand/sprites/box*` |
+
+The dot grid is the main mark. Sub-services take a `PixelSprite` tile. SVG plus 512, 192 and 32 px PNGs, in Light and Graphite. Rebuild everything, cover included, with `node brand/build.mjs`.
+
 ## What is in here
 
 | Path | What |

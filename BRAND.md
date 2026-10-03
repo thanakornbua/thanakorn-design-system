@@ -79,8 +79,10 @@ No stock photos, no illustration. Visuals are data, type, dots and the gradient 
 
 ## Iconography
 
-- **No logo mark.** The Wordmark is the mark: `thanakorn` in Geist 600 with an `ember` dot as the full stop; short form `tan.`.
-- **Pixel marks** (`PixelSprite`) are the one exception to "no decorative icons", and only beside the pixel finish.
+- **Logo: the dot-grid mark.** A 4×4 Lifedots grid on an `ink` tile: ten past dots in `surface`, one `ember` "today" dot, five future dots in `muted` (`brand/logo/`). Use it for avatars, favicons and app icons of the main identity.
+- **Wordmark:** `thanakorn` in Geist 600 with an `ember` dot as the full stop; short form `tan.`. Use it wherever the name is read.
+- **Sub-services** (the tools behind thanakorn.site) take a `PixelSprite` on a `surface` tile as their logo, never the dot-grid mark: Uptime Kuma `pulse`, Homebox `box` (`brand/sprites/`).
+- **Pixel marks** (`PixelSprite`) are otherwise the one exception to "no decorative icons", and only beside the pixel finish.
 - **Lucide only**, 1.5px stroke at 20px+, 2px at 16px, `currentColor`, always beside a text label. Fixed meanings: `arrow-up-right` opens an external site in a new tab; `arrow-right` goes somewhere inside the site; `rotate-ccw` retries.
 - **Typed glyphs over icons:** `→` on navigating links, `·` as the mono separator, `≈` for estimates, and clinical notation (`±`, `128/84`).
 - **No emoji, ever.** Icon-only buttons carry an `aria-label`; decorative icons are `aria-hidden`.
