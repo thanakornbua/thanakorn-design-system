@@ -1,0 +1,150 @@
+/* thanakorn. status page theme for Uptime Kuma v2
+   Source: thanakorn-design-system (tokens.json). A status page is working UI, so it is flat:
+   no field, no texture, one lagoon GradientRule under the overall status. Light is default;
+   Graphite applies when Kuma sets body.dark (theme "auto" follows the browser).
+   Apply: see integrations/uptime-kuma/README.md */
+
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap");
+
+/* ---------- Tokens: Light ---------- */
+:root {
+  --background: #f7f8fa;  --surface: #ffffff;  --surface-2: #f0f2f5;
+  --border: #e2e5ea;  --border-strong: #c8cdd5;  --border-control: #7d8590;
+  --ink: #0f0f0e;  --text-2: #3d4148;  --muted: #626872;
+  --action: #1a6fad;  --action-hover: #0f5a96;  --action-subtle: #eaf3fb;  --on-action: #ffffff;  --focus: #1a6fad;
+  --success: #18774f;  --success-subtle: #e6f4ee;
+  --warning: #a64b06;  --warning-subtle: #fbf0e4;
+  --urgent: #c0392b;   --urgent-subtle: #fbeceb;
+  --lagoon-1: #01976d;  --lagoon-2: #5a76e4;
+  --shadow-sm: 0 1px 3px rgba(15, 20, 30, 0.06);
+  --shadow-md: 0 6px 16px rgba(15, 20, 30, 0.10);
+  --radius-sm: 4px;  --radius-md: 8px;  --radius-lg: 14px;  --radius-pill: 999px;
+  --ease: cubic-bezier(0.2, 0, 0.38, 0.9);
+  --font-sans: "Geist", "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --bs-body-bg: var(--background);  --bs-body-color: var(--ink);  --bs-border-color: var(--border);
+  --bs-link-color: var(--action);  --bs-link-hover-color: var(--action-hover);
+  --bs-font-sans-serif: var(--font-sans);  --bs-font-monospace: var(--font-mono);
+}
+
+/* ---------- Tokens: Graphite ---------- */
+body.dark, .dark, [data-bs-theme="dark"], [data-theme="graphite"] {
+  --background: #1a1a1a;  --surface: #212121;  --surface-2: #2a2a2a;
+  --border: #333333;  --border-strong: #474747;  --border-control: #969696;
+  --ink: #ffffff;  --text-2: #c6c6c6;  --muted: #969696;
+  --action: #78a9ff;  --action-hover: #a6c8ff;  --action-subtle: #1c2a3a;  --on-action: #0f0f0e;  --focus: #ffffff;
+  --success: #42be65;  --success-subtle: #1b2e24;
+  --warning: #f1c21b;  --warning-subtle: #33290d;
+  --urgent: #ff8389;   --urgent-subtle: #3a1f21;
+  --lagoon-1: #37c695;  --lagoon-2: #8aa6fe;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Base ---------- */
+body, body.dark {
+  background-color: var(--background) !important;
+  color: var(--ink) !important;
+  font-family: var(--font-sans) !important;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, h6, .title-flex { font-family: var(--font-sans) !important; font-weight: 600 !important; letter-spacing: -0.02em; color: var(--ink) !important; }
+a { color: var(--action); text-decoration: none; }
+a:hover { color: var(--action-hover); text-decoration: underline; }
+.text-muted, small, .small, .word { color: var(--muted) !important; }
+::selection { background: var(--action); color: var(--on-action); }
+:focus-visible { outline: 2px solid var(--focus) !important; outline-offset: 2px !important; box-shadow: none !important; }
+
+/* ---------- Layer 1 ---------- */
+.shadow-box, .dark .shadow-box {
+  background-color: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-sm) !important;
+  color: var(--ink) !important;
+}
+
+/* ---------- Header ---------- */
+.title-flex { font-size: 2rem; }
+.title-flex img, .logo-wrapper img { border-radius: var(--radius-md); }
+
+/* ---------- Overall status: the one accent rule on the page ---------- */
+.overall-status { position: relative; padding-bottom: 16px !important; font-weight: 600 !important; }
+.overall-status::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--lagoon-1), var(--lagoon-2));
+  background: linear-gradient(90deg in oklch, var(--lagoon-1), var(--lagoon-2));
+}
+.overall-status .ok      { color: var(--success) !important; }
+.overall-status .warning { color: var(--warning) !important; }
+.overall-status .danger  { color: var(--urgent) !important; }
+
+/* ---------- Groups ---------- */
+.group-title, .group-list h2 {
+  font-family: var(--font-mono) !important; font-size: 0.75rem !important; font-weight: 500 !important;
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--action) !important;
+}
+.group-list .item-name, .item-name { font-weight: 500 !important; color: var(--ink) !important; }
+.monitor-list .item, .dark .monitor-list .item {
+  border-radius: var(--radius-md) !important;
+  transition: background-color 110ms var(--ease);
+}
+.monitor-list .item:hover { background-color: var(--surface-2) !important; }
+
+/* ---------- Heartbeats: status colour, no ember (ember = one "now" per surface) ---------- */
+.beat, .dark .beat             { background-color: var(--success) !important; border-radius: 3px !important; }
+.beat.down, .dark .beat.down   { background-color: var(--urgent) !important; }
+.beat.pending, .dark .beat.pending { background-color: var(--warning) !important; }
+.beat.maintenance, .dark .beat.maintenance { background-color: var(--muted) !important; }
+.beat.empty, .dark .beat.empty { background-color: var(--border) !important; }
+.hp-bar-big .time-info, .time-info { color: var(--muted) !important; font-family: var(--font-mono) !important; font-size: 0.7rem; }
+
+/* ---------- Badges: a word always rides with the colour ---------- */
+.badge {
+  font-family: var(--font-mono) !important; font-weight: 500 !important; font-size: 0.72rem !important;
+  letter-spacing: 0.04em; border-radius: var(--radius-sm) !important; padding: 0.3em 0.55em !important;
+  font-variant-numeric: tabular-nums;
+}
+.badge.bg-primary, .badge.bg-success { background-color: var(--success-subtle) !important; color: var(--success) !important; }
+.badge.bg-danger  { background-color: var(--urgent-subtle)  !important; color: var(--urgent)  !important; }
+.badge.bg-warning { background-color: var(--warning-subtle) !important; color: var(--warning) !important; }
+.badge.bg-maintenance, .badge.bg-secondary { background-color: var(--surface-2) !important; color: var(--muted) !important; }
+.uptime, .ping, .cert-exp { font-weight: 600 !important; font-variant-numeric: tabular-nums; color: var(--ink) !important; }
+
+/* ---------- Buttons: pill, one interactive colour ---------- */
+.btn { font-family: var(--font-sans) !important; font-weight: 500 !important; border-radius: var(--radius-pill) !important; transition: background-color 110ms var(--ease), transform 110ms var(--ease); }
+.btn:active { transform: scale(0.98); }
+.btn-primary, .dark .btn-primary { background-color: var(--action) !important; border-color: var(--action) !important; color: var(--on-action) !important; }
+.btn-primary:hover { background-color: var(--action-hover) !important; border-color: var(--action-hover) !important; }
+.btn-normal, .btn-outline-normal, .btn-secondary, .btn-light { background-color: var(--surface) !important; border: 1px solid var(--border-control) !important; color: var(--ink) !important; }
+.btn-danger { background-color: var(--urgent) !important; border-color: var(--urgent) !important; color: var(--on-action) !important; }
+
+/* ---------- Forms, menus, modals (edit mode) ---------- */
+.form-control, .form-select, .dark .form-control, .dark .form-select {
+  background-color: var(--surface) !important; border: 1px solid var(--border-control) !important;
+  border-radius: var(--radius-md) !important; color: var(--ink) !important;
+}
+.form-control:focus, .form-select:focus { border-color: var(--action) !important; box-shadow: none !important; }
+.dropdown-menu, .modal-content, .dark .dropdown-menu, .dark .modal-content {
+  background-color: var(--surface) !important; border: 1px solid var(--border) !important;
+  border-radius: var(--radius-lg) !important; box-shadow: var(--shadow-md) !important; color: var(--ink) !important; backdrop-filter: none !important;
+}
+.dropdown-item { color: var(--ink) !important; }
+.dropdown-item:hover { background-color: var(--surface-2) !important; }
+
+/* ---------- Incidents and maintenance: tinted ground, strong word ---------- */
+.incident, .dark .incident { border-radius: var(--radius-lg) !important; border: 1px solid var(--border) !important; box-shadow: none !important; }
+.incident.bg-danger, .incident.bg-dark { background-color: var(--urgent-subtle) !important; color: var(--ink) !important; }
+.incident.bg-warning { background-color: var(--warning-subtle) !important; color: var(--ink) !important; }
+.incident.bg-info, .incident.bg-primary, .incident.bg-light { background-color: var(--action-subtle) !important; color: var(--ink) !important; }
+.maintenance-bg-info, .shadow-box.bg-maintenance { background-color: var(--surface-2) !important; color: var(--ink) !important; }
+
+/* ---------- Footer ---------- */
+footer, footer .powered-by, .refresh-info { color: var(--muted) !important; font-family: var(--font-mono) !important; font-size: 0.75rem !important; }
+
+/* ---------- Thai: extra leading so tone marks do not clip ---------- */
+:lang(th) { font-family: "IBM Plex Sans Thai", var(--font-sans) !important; line-height: 1.8; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } .btn:active { transform: none; } }
