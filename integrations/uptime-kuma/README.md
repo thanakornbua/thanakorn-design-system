@@ -23,4 +23,4 @@ Copy the file first with `scp integrations/uptime-kuma/status-page.css vps-deplo
 
 ## Look
 
-<img src="../../assets/status-page-light.png" alt="Status page in Graphite" width="900">
+<img src="../../assets/status-page-graphite.png" alt="Status page in Graphite" width="900">
