@@ -49,7 +49,7 @@ Both screenshots come from [`examples/index.html`](examples/index.html). Add `?g
 <script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js"></script>
 <script src="components/bundle.js"></script>
-<html data-theme="graphite"> <!-- or "light" (default) -->
+<!-- on <html>: data-theme="light" (default) or data-theme="graphite" -->
 ```
 
 ```js
