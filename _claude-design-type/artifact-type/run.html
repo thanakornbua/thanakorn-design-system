@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+/* Design System live previews (payload-src/src/ds/preview-runner.ts): takes the document the page parked under the token in the hash, sets its
+ * own URL to the card's, and writes the document during this parse: one load, and relative references resolve from the card's folder. */
+(function () {
+  var parked = null;
+  try { parked = parent !== window && parent.__dsPreviewRunner ? parent.__dsPreviewRunner.take(location.hash.slice(1)) : null; } catch (e) {}
+  if (!parked) {
+    document.write('<p style="font:13px/1.4 system-ui,sans-serif;color:#777;margin:16px">This page runs a design system\u2019s component previews. Open the design system to see them.</p>');
+    return;
+  }
+  /* a <base> spliced by Frame would resolve every reference from the version root */
+  var bases = document.querySelectorAll('base');
+  for (var i = 0; i < bases.length; i += 1) bases[i].remove();
+  history.replaceState(null, '', parked.url);
+  document.write(parked.html);
+})();
+</script>
