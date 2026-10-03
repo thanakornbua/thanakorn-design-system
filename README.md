@@ -48,6 +48,8 @@ The dot grid is the main mark. Sub-services take a `PixelSprite` tile. SVG plus 
 | [`components/`](components) | `bundle.js` (global `window.Thanakorn`), `bundle.css`, `index.d.ts`, and a README and preview per component. |
 | [`fonts/`](fonts) | Geist (variable) and IBM Plex Sans Thai. IBM Plex Serif, Mono and Pixelify Sans load from Google Fonts. |
 | [`assets/Examples/`](assets/Examples) | Contact sheets of every template, finish, combination and dot accent, in both themes. |
+| [`integrations/`](integrations) | Themes for Uptime Kuma (status page CSS + logo) and Homebox (nginx proxy that injects CSS + icons). |
+| [`brand/`](brand) | Dot-grid logo, sub-service sprite tiles and `build.mjs`, which renders them and the cover. |
 | [`_claude-design-type/`](_claude-design-type) | Reference copy of the Claude Design runtime and format docs that produced this system. |
 
 ## Use it
