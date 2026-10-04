@@ -82,5 +82,5 @@ function emit(dir, base, svgFor) {
 }
 
 emit(path.join(root, "brand/logo"), "logo", logoSvg);
-for (const name of ["pulse", "box"]) emit(path.join(root, "brand/sprites"), name, (t) => spriteSvg(name, t));
+for (const name of ["pulse", "box", "slides"]) emit(path.join(root, "brand/sprites"), name, (t) => spriteSvg(name, t));
 rmSync(tmp, { recursive: true, force: true });
